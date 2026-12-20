@@ -1,11 +1,11 @@
 {
-  "version": "1.11.0",
-  "notes": "StarTrace 1.11.0. Le détail figure sur la page de la release.",
-  "pub_date": "2026-12-20T13:36:33Z",
+  "version": "1.11.1",
+  "notes": "StarTrace 1.11.1. Le détail figure sur la page de la release.",
+  "pub_date": "2026-12-20T14:00:12Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZVJtVWpVd08zU0dGUGRHdWdJbCtCZWc1MERBeWwvcVpkdlpaakwxTzZMRm9QVE90bWZrWTVxRWQ5OGwyY3RCY0FQZE11WmZPNllwNkhpQmNsUU8yYnhWNTBSbmxUa2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzcyNzUwCWZpbGU6U3RhclRyYWNlXzEuMTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMS4wCnh3dG9ZQXJVa3BPdlVGZlkxWjN0RlloUWJXR2xpWXBtandmMmh0OEtON0hKSjhhUDJwM0dmV0Q4YmVSR1IzZVNrWTUyZ0h5STNEeWo5LzBmNTBDcUFRPT0K",
-      "url": "https://github.com/Rooot3301/StarTrace-distribution/releases/download/v1.11.0-evocati.1/StarTrace_1.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZVJtVWpVd08zU01EaHM0YldUR0VUTEhETTc2Wk55d2JlMFF4QjRyNmF5cUhyQURhWVZaM1poTWxkWk9LQlB4Vk5wVDFvdk1VUURkNFNpckZlSjA4UXlQMmZoV0YvSXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc1MTQ1CWZpbGU6U3RhclRyYWNlXzEuMTEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMS4xCk5WdWJ3cGZydm5kMHk3UEt3K0h6KzdyMkRyVE9zVkxaVFdPWVNuUXg2WGZRRE1RNytZNVlYTVljdFNRbjMzamw3VndkazRUNzZ6Zi9pTDg1aVJiUkJBPT0K",
+      "url": "https://github.com/Rooot3301/StarTrace-distribution/releases/download/v1.11.1-evocati.1/StarTrace_1.11.1_x64-setup.exe"
     }
   }
 }
