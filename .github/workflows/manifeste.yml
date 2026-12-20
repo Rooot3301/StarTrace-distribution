@@ -81,8 +81,27 @@ jobs:
             exit 0
           fi
 
+          # Le canal se lit sur le tag, comme dans le workflow qui construit :
+          # un suffixe (`v1.10.1-evocati.1`) désigne une préversion. La case
+          # « Set as a pre-release » ne suffisait pas : décochée par mégarde à
+          # la publication de la 1.10.1-evocati.1, elle a envoyé la préversion
+          # sur le canal LIVE. Case et tag doivent désormais s'accorder ; en
+          # cas de désaccord, rien n'est écrit et la publication échoue.
+          case "$TAG" in
+            *-*) canal=evocati ;;
+            *)   canal=live ;;
+          esac
+          if [ "$canal" = "evocati" ] && [ "$PREVERSION" != "true" ]; then
+            echo "::error::$TAG est une préversion, mais la release n'est pas marquée « pre-release ». Aucun manifeste touché : repassez la release en brouillon, cochez « Set as a pre-release », puis publiez-la de nouveau."
+            exit 1
+          fi
+          if [ "$canal" = "live" ] && [ "$PREVERSION" = "true" ]; then
+            echo "::error::$TAG est une version LIVE, mais la release est marquée « pre-release ». Aucun manifeste touché : repassez la release en brouillon, décochez « Set as a pre-release », puis publiez-la de nouveau."
+            exit 1
+          fi
+
           # Une préversion ne touche jamais le manifeste du canal LIVE.
-          if [ "$PREVERSION" = "true" ]; then
+          if [ "$canal" = "evocati" ]; then
             cible=evocati.json
           else
             cible=latest.json
@@ -108,7 +127,7 @@ jobs:
           cat "$cible"
 
           # --- le manifeste signé, pour l'installation depuis l'application ---
-          if [ "$PREVERSION" = "true" ]; then
+          if [ "$canal" = "evocati" ]; then
             signe=update-evocati.json
           else
             signe=update-live.json
