@@ -20,9 +20,10 @@ nom.
 
 ## Garantie
 
-Aucune. Le logiciel est fourni « en l'état ». Il lit des fichiers de journal
-et n'écrit que ce que vous lui demandez d'exporter, mais rien n'est garanti,
-pas même qu'il fonctionne. L'auteur ne peut être tenu responsable d'aucun
+Aucune. Le logiciel est fourni « en l'état ». Il lit les fichiers de journal
+du jeu sans jamais les modifier, et n'écrit que dans son propre dossier de
+données, dans les exports que vous demandez et, si vous l'activez, dans le
+démarrage de Windows. Rien n'est garanti, pas même qu'il fonctionne. L'auteur ne peut être tenu responsable d'aucun
 dommage résultant de son usage.
 
 ## Star Citizen
@@ -31,6 +32,41 @@ StarTrace est un outil indépendant. Il n'est ni affilié à, ni approuvé par,
 ni soutenu par Cloud Imperium Games ou Roberts Space Industries. Star Citizen
 est une marque de Cloud Imperium Rights LLC.
 
-StarTrace ne modifie pas le jeu, ne s'y injecte pas, et ne communique avec
-aucun de ses services. Il lit les journaux que le jeu écrit sur votre disque,
-et rien d'autre.
+StarTrace ne modifie pas le jeu, ne s'y injecte pas, et ne se connecte à
+aucun compte. Il lit les journaux que le jeu écrit sur votre disque. Sur
+votre demande, il lit aussi la télémétrie que le jeu expose sur votre propre
+poste (`127.0.0.1`), sans jamais le piloter. À l'ouverture, il consulte la
+page publique d'état des services de Roberts Space Industries et la dernière
+version publiée sur GitHub. Il n'envoie aucune donnée vous
+concernant.
+
+## Composants de Cloud Imperium Games
+
+La lecture de la télémétrie repose sur des définitions adaptées du Star
+Citizen SDK de Roberts Space Industries. Ces définitions et leurs adaptations
+restent régies par la « Star Citizen Developer Terms and Licence », dont le
+texte accompagne l'application dans son dossier d'installation :
+`licenses/STAR-CITIZEN-DEVELOPER-TERMS.txt`. Les modifications apportées sont
+décrites dans `licenses/CIG-NOTICE.txt`. Les restrictions de la section « Ce que vous
+ne pouvez pas faire » ne s'appliquent pas à ces composants, et ne limitent
+aucun des droits que cette licence vous accorde sur eux.
+
+## Visuels du Fankit de Star Citizen
+
+Les logos de constructeurs et le logo « Made By The Community » viennent du
+Fankit de Star Citizen et restent la propriété de Cloud Imperium Rights. Ils
+sont utilisés tels quels selon le Fankit Agreement, et ne sont pas couverts
+par cette licence : elle ne vous accorde aucun droit sur eux. Leur mention
+accompagne l'application : `licenses/FANKIT-NOTICE.txt`.
+
+## Autres composants
+
+L'application embarque des bibliothèques libres, chacune sous sa propre
+licence. Leur liste et leurs textes de licence accompagnent l'application :
+`licenses/THIRD-PARTY-NOTICES.txt`. Les restrictions de cette licence ne
+s'appliquent pas à elles.
+
+L'illustration anatomique du Compagnon (`anatomie/`) est tirée d'une
+planche de Wikimedia Commons placée dans le domaine public ; ses
+auteurs sont cités dans `anatomie/SOURCES.txt`. Les restrictions de cette
+licence ne s'y appliquent pas.
