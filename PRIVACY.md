@@ -41,9 +41,12 @@ session can read it.
   downloaded only if you click.
 - **Service status**: StarTrace reads the public Roberts Space Industries
   status page, on startup or when you refresh it.
+- **News** (since version 1.16.0): StarTrace reads the public feed of the
+  official Star Citizen YouTube channel, only when you open the "Statut RSI"
+  screen or refresh it.
 
-As with any website, GitHub and Roberts Space Industries then see your IP
-address. StarTrace sends them nothing else about you or your game.
+As with any website, GitHub, Roberts Space Industries and YouTube (Google)
+then see your IP address. StarTrace sends them nothing else about you or your game.
 
 ## What you share
 

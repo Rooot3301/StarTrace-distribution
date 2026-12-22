@@ -42,9 +42,12 @@ StarTrace : une personne qui a accès à votre session Windows peut les lire.
   dans les Paramètres. L'installeur n'est téléchargé que si vous cliquez.
 - **État des services** : StarTrace lit la page publique de Roberts Space
   Industries, à l'ouverture ou quand vous l'actualisez.
+- **Actualités** (depuis la version 1.16.0) : StarTrace lit le flux public de
+  la chaîne YouTube officielle de Star Citizen, seulement quand vous ouvrez
+  l'écran « Statut RSI » ou l'actualisez.
 
-Comme pour tout site, GitHub et Roberts Space Industries voient alors votre
-adresse IP. StarTrace ne leur transmet rien d'autre sur vous ou votre partie.
+Comme pour tout site, GitHub, Roberts Space Industries et YouTube (Google)
+voient alors votre adresse IP. StarTrace ne leur transmet rien d'autre sur vous ou votre partie.
 
 ## Ce que vous partagez
 
